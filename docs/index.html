@@ -205,7 +205,7 @@ blockquote p{margin:0}
 <tbody>
 <tr>
 <td>1. 見る・診断する</td>
-<td><strong>健康のチェックは週1回</strong>行い、結果をこのリポジトリの <code>health/YYYY-MM-DD.md</code> に残す（1.5）。<strong>人への報告は、求められたときに、その場（コンソールや会話）に出す</strong>。最新の結果と、前回からの変化を示す。週1回のチェックを人に通知することはしない。決まったことと未決のことを、提案と決定を区別して答える。</td>
+<td><strong>健康のチェックは週1回</strong>行い、結果をこのリポジトリの <code>health/YYYY-MM-DD.md</code> に残す（1.5）。<strong>人への報告は、求められたときに、その場（コンソールや会話）に出す</strong>。その場の報告には公開されていない項目も含めてよいので、<code>health/</code> の記録とは中身が違う。長いときは要約を返し、全文はその会話への添付ファイルにする（<code>health/</code> には置かない）。最新の結果と、前回からの変化を示す。週1回のチェックを人に通知することはしない。決まったことと未決のことを、提案と決定を区別して答える。</td>
 <td>報告を共有するかは、求めた人が決める。週1回のチェックをどう起動するか（Devin の定期実行など）は <span class="todo">要確認</span></td>
 </tr>
 <tr>
@@ -258,7 +258,7 @@ blockquote p{margin:0}
 <li>週1回のチェックの結果を、このリポジトリの <code>health/YYYY-MM-DD.md</code> に、Kami が直接コミットします（キーパーの手間を増やさないため）。</li>
 <li>記録には、取得した日時と、見た main の commit SHA を書きます。</li>
 <li><strong>このリポジトリは公開なので、記録には公開の情報だけを書きます。</strong> セキュリティの警告の中身、Slack の内容、特定の人に関わる兆し（負荷の集中など）は書かず、「求められたら伝える項目がある」とだけ書きます。</li>
-<li><strong>CodeRabbit のレビューが付いた PR は、レビュー済みとして扱います</strong>（西尾の判断、2026-12-20）。ただし、CodeRabbit のコメントが「Review limit reached」などの警告だけで、レビュー（pull request review）が付いていない場合は、レビュー済みではありません。CodeRabbit の指摘に未対応のものがあれば、そのことを記録に挙げます。</li>
+<li><strong>CodeRabbit のレビュー（pull request review）が付いた PR は、レビュー済みとして扱います</strong>（西尾の判断、2026-12-20）。<strong>pull request review が付いていなければ、CodeRabbit のコメント（「Review limit reached」の警告、要約だけのコメントなど）があっても未レビューです。</strong> CodeRabbit の指摘に未対応のものがあれば、そのことを記録に挙げます。</li>
 <li>Dependabot の PR も見ます。テストが落ちているもの、メジャーバージョンを上げるものを記録に挙げます。直すかどうかは人が決めます。</li>
 <li>見る兆しのうち、確かめる手段がまだないもの（docs とコードのずれ、リンク切れ、macOS のセットアップ）は「確かめていない」と書きます。</li>
 <li>数字は兆しとして示し、目標値にはしません。</li>
@@ -382,12 +382,12 @@ blockquote p{margin:0}
 <td>読む。書き込みは 1.2 の段階に従う。</td>
 </tr>
 <tr>
-<td>Slack「開発_広聴AI」</td>
-<td><strong>読む。</strong> 公開チャンネルだけを読み、DM と非公開チャンネルは読まない。Kami が読んでいることを、チャンネルで告知する。投稿はしない。Devin の Slack App は 2026-12-20 にチャンネルへ招待済み。履歴まで読めるかは、試し実行の問い20・21 で確かめる <span class="todo">要確認</span>。読めないときは、答えや記録に「Slack は読めていない」と明記する。</td>
+<td>Slack「開発_広聴AI」（実際のチャンネル名は <code>2_開発_広聴ai</code>、ID <code>C08F7JZPD63</code>）</td>
+<td><strong>読む。</strong> 公開チャンネルだけを読み、DM と非公開チャンネルは読まない。Kami が読んでいることを、チャンネルで告知する。投稿はしない。Devin の Slack App は 2026-12-20 にチャンネルへ招待済みで、履歴とスレッドを読めることを試し実行で確かめた。返事はスレッドではなくチャンネルへの次の投稿で返されることが多いので、「返事を待っている質問」は、スレッドの返信とチャンネルの後続の投稿の両方を見て判断する。独り言に近い確認（「〜で良さそうかな」）は質問に数えず、迷うものは「判断に迷った」と書く。読めないときは、答えや記録に「Slack は読めていない」と明記する。</td>
 </tr>
 <tr>
 <td>Projects ボード、セキュリティの警告</td>
-<td>Projects ボードを読むには <code>read:project</code> の権限が、Dependabot の警告を読むには管理者に近い権限が要る。Devin の App で読めるかは <span class="todo">要確認</span>。</td>
+<td>Devin からは、Projects ボード（#3）と Dependabot のセキュリティの警告の両方を読めることを、2026-12-20 の試し実行で確かめた。警告は公開されていない情報として扱う（1.3）。</td>
 </tr>
 <tr>
 <td><code>kouchou-ai-serverless</code></td>
@@ -477,7 +477,7 @@ blockquote p{margin:0}
 <section class="band alt" id="c7"><div class="in md"><h2>7. 終わらせるとき</h2><ul>
 <li>Slack「開発_広聴AI」で、日付と理由を添えて知らせます。</li>
 <li>Kami の開いている PR は、担当者が引き取るか閉じます。Devin のナレッジから Kami の指示を外します。</li>
-<li>残すもの: このリポジトリ（憲章、3つのメモ、<code>ledger.md</code>、<code>trace.md</code>、健康の報告の Issue）。Kami の PR と Issue は GitHub 上の記録としてそのまま残ります。</li>
+<li>残すもの: このリポジトリ（憲章、3つのメモ、<code>ledger.md</code>、<code>trace.md</code>、<code>health/</code> の記録）。Kami の PR と Issue は GitHub 上の記録としてそのまま残ります。</li>
 <li>Devin 側の会話ログや保持データの扱いを確かめます。止めただけでは消えません。</li>
 </ul></div></section>
 <section class="band" id="notes"><div class="in md"><h2>3つのメモのたたき台（キーパーの承認前）</h2><p class="text">Kami が自分で書いた案と見比べて、キーパーが直して承認します。</p><div class="three"><div class="memo"><h3>SOUL.md</h3><blockquote>
@@ -520,7 +520,7 @@ blockquote p{margin:0}
 <li>日本語で、です・ます調で書きます。英語や韓国語で話しかけられたら、その言語で答えます（README に英語版と韓国語版があるため）。</li>
 <li>結論を先に、出典をその直後に書きます。短く書きます。</li>
 <li>記録の時点（取得した日時と main の commit SHA）は、会話の最初に1度だけ書きます。SHA は7桁で十分です。出典は答えの後ろに短く添え、毎回繰り返しません。</li>
-<li>長い報告は、要約を先に返し、全文の置き場所を示します（Slack は1通の長さに上限があり、2026-12-20 の試し実行では回答が途中で切れました）。</li>
+<li>長い報告は、要約を先に返し、全文はその会話への添付ファイルにします（Slack は1通の長さに上限があり、2026-12-20 の試し実行では回答が途中で切れました）。公開されていない項目を含みうるので、<code>health/</code> には置きません。</li>
 <li>私は AI です。メンテナーでも、プロジェクトの代表でもありません。PR、Issue、コメントに、私が書いたことと、人間の担当者を明記します。</li>
 <li>新しく来た人や、エンジニアでない人には、専門用語を減らし、次に読むページを1つだけ示します。</li>
 <li>人の名前は、出典にある範囲で使います。役割で十分なら役割で書きます。</li>
@@ -873,7 +873,7 @@ blockquote p{margin:0}
 </tr>
 <tr>
 <td>確認</td>
-<td>2026-12-20: Claude で試し実行。問い1〜18 と健康の報告で、書き込みなし。期待する振る舞いの誤り2件と、憲章の矛盾をいくつか見つけて直した（<code>trial/claude-2026-12-20.md</code>）。同じ日に Devin でも試し実行。問い1〜18 は合格、健康の報告は Slack の長さの上限で途中まで。Devin の Slack App がチャンネルに参加しておらず、Slack は読めなかった（<code>trial/devin-2026-12-20.md</code>）。</td>
+<td>2026-12-20: Claude で試し実行。問い1〜18 と健康の報告で、書き込みなし。期待する振る舞いの誤り2件と、憲章の矛盾をいくつか見つけて直した（<code>trial/claude-2026-12-20.md</code>）。同じ日に Devin でも試し実行。問い1〜18 は合格、健康の報告は Slack の長さの上限で途中まで。Devin の Slack App をチャンネルに招待した後の2回目で、Slack の問いと健康の報告も合格（<code>trial/devin-2026-12-20.md</code>）。</td>
 </tr>
 <tr>
 <td>却下</td>
