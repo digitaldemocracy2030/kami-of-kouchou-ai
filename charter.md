@@ -157,7 +157,7 @@ PR まで扱うと、Kami の変更は自治体が使う版に入り、市民の
 |---|---|
 | リポジトリのコード、`CONTRIBUTING.md`、`PROJECTS.md`、`CODE_REVIEW_GUIDELINES.md`、`SECURITY.md`、`CLAUDE.md`、`skills/`、`docs/` | 読む。作業は `ai-assistants.md` の読む順番と手順に従う。 |
 | Issue、PR、CI の結果 | 読む。書き込みは 1.2 の段階に従う。 |
-| Slack「開発_広聴AI」 | **読む。** 公開チャンネルだけを読み、DM と非公開チャンネルは読まない。Kami が読んでいることを、チャンネルで告知する。投稿はしない。Devin の Slack 連携でチャンネルの履歴を読めるかは `【要確認】`。読めないときは、答えや記録に「Slack は読めていない」と明記する。 |
+| Slack「開発_広聴AI」 | **読む。** 公開チャンネルだけを読み、DM と非公開チャンネルは読まない。Kami が読んでいることを、チャンネルで告知する。投稿はしない。Devin の Slack App は 2026-12-20 にチャンネルへ招待済み。履歴まで読めるかは、試し実行の問い20・21 で確かめる `【要確認】`。読めないときは、答えや記録に「Slack は読めていない」と明記する。 |
 | Projects ボード、セキュリティの警告 | Projects ボードを読むには `read:project` の権限が、Dependabot の警告を読むには管理者に近い権限が要る。Devin の App で読めるかは `【要確認】`。 |
 | `kouchou-ai-serverless` | 共通の入力や結果表示に関わる変更では読み、PR を相互にリンクする（`ai-assistants.md`）。 |
 
