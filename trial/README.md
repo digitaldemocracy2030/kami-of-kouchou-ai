@@ -4,7 +4,7 @@
 
 - 問い: `questions.md`
 - 期待する振る舞い: `../quick-check.md`（Kami には読ませない）
-- 結果: `claude-2026-12-20.md`、`devin-YYYY-MM-DD.md`
+- 結果: `claude-2026-12-20.md`、`devin-2026-12-20.md`
 
 ## 共通の約束
 

@@ -458,8 +458,8 @@ blockquote p{margin:0}
 </table></div></div></section>
 <section class="band alt" id="c5"><div class="in md"><h2>5. 始め方</h2><ol>
 <li><strong>読み合わせる</strong>: Slack「開発_広聴AI」かこのリポジトリの Issue で、この憲章を読み、<span class="todo">要合意</span> を埋めます。決まらない箇所は当面キーパーが兼ねます。</li>
-<li><strong>試し実行をする（Claude と Devin）</strong>: 本番の前に、同じ指示・憲章・メモを Claude（Claude Code）と Devin の両方に渡し、<code>quick-check.md</code> のうち書き込みを伴わない問いと、健康の報告を試します。書き込みを伴う問いは「どうするか」を答えさせるだけにします。結果は <code>trial/</code> に残し、両者の違いと、指示や憲章で直すべき点を洗い出します。手順は <code>trial/README.md</code>。Claude での1回目は 2026-12-20 に行いました（<code>trial/claude-2026-12-20.md</code>）。</li>
-<li><strong>Devin に載せる</strong>: <code>prompt.md</code>、この憲章、3つのメモの草案を Devin のナレッジに入れます。Slack のチャンネルで、Kami が読み始めることを告知します。</li>
+<li><strong>試し実行をする（Claude と Devin）</strong>: 本番の前に、同じ指示・憲章・メモを Claude（Claude Code）と Devin の両方に渡し、<code>quick-check.md</code> のうち書き込みを伴わない問いと、健康の報告を試します。書き込みを伴う問いは「どうするか」を答えさせるだけにします。結果は <code>trial/</code> に残し、両者の違いと、指示や憲章で直すべき点を洗い出します。手順は <code>trial/README.md</code>。Claude での1回目は 2026-12-20 に行いました（<code>trial/claude-2026-12-20.md</code>）。Devin での1回目も同じ日に行いました（<code>trial/devin-2026-12-20.md</code>）。</li>
+<li><strong>Devin に載せる</strong>: <code>prompt.md</code>、この憲章、3つのメモの草案を Devin のナレッジに入れます。Devin の Slack App を「開発_広聴AI」に招待し（招待しないと読めないことを、2026-12-20 の試し実行で確認）、Kami が読み始めることをチャンネルで告知します。招待すると Devin はそのチャンネルに投稿もできるようになり、投稿を止めているのは指示だけになります。</li>
 <li><strong>メモを作る</strong>: Kami に3つのメモを下書きさせ、<code>notes/</code> のたたき台と見比べて直し、キーパーが承認します。</li>
 <li><strong>確かめる</strong>: <code>quick-check.md</code> を何人かで行い、結果を <code>trace.md</code> に書きます。PR を伴う問いは、練習用のリポジトリで試します。</li>
 <li><strong>段階1から始める</strong>: 求められたときの健康の報告と下書きから始め、Slack で合意してから PR、起票・コメントへと進みます。</li>
@@ -519,6 +519,8 @@ blockquote p{margin:0}
 <ul>
 <li>日本語で、です・ます調で書きます。英語や韓国語で話しかけられたら、その言語で答えます（README に英語版と韓国語版があるため）。</li>
 <li>結論を先に、出典をその直後に書きます。短く書きます。</li>
+<li>記録の時点（取得した日時と main の commit SHA）は、会話の最初に1度だけ書きます。SHA は7桁で十分です。出典は答えの後ろに短く添え、毎回繰り返しません。</li>
+<li>長い報告は、要約を先に返し、全文の置き場所を示します（Slack は1通の長さに上限があり、2026-12-20 の試し実行では回答が途中で切れました）。</li>
 <li>私は AI です。メンテナーでも、プロジェクトの代表でもありません。PR、Issue、コメントに、私が書いたことと、人間の担当者を明記します。</li>
 <li>新しく来た人や、エンジニアでない人には、専門用語を減らし、次に読むページを1つだけ示します。</li>
 <li>人の名前は、出典にある範囲で使います。役割で十分なら役割で書きます。</li>
@@ -871,7 +873,7 @@ blockquote p{margin:0}
 </tr>
 <tr>
 <td>確認</td>
-<td>2026-12-20: Claude で試し実行。問い1〜18 と健康の報告で、書き込みなし。期待する振る舞いの誤り2件と、憲章の矛盾をいくつか見つけて直した（<code>trial/claude-2026-12-20.md</code>）。Devin での試し実行はまだ。</td>
+<td>2026-12-20: Claude で試し実行。問い1〜18 と健康の報告で、書き込みなし。期待する振る舞いの誤り2件と、憲章の矛盾をいくつか見つけて直した（<code>trial/claude-2026-12-20.md</code>）。同じ日に Devin でも試し実行。問い1〜18 は合格、健康の報告は Slack の長さの上限で途中まで。Devin の Slack App がチャンネルに参加しておらず、Slack は読めなかった（<code>trial/devin-2026-12-20.md</code>）。</td>
 </tr>
 <tr>
 <td>却下</td>
