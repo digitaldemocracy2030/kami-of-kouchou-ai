@@ -8,31 +8,31 @@ civic.ai の「[Set up your own Kami](https://civic.ai/kami/)」に沿って、�
 
 ## この Kami の仕事
 
-**開発の記録係**です。「何が決まったか」「今どうなっているか」「どこから始めればよいか」に、Issue、PR、docs、定例メモを出典として示しながら答えます。コードを書く、レビューする、投稿する、通知する、といったことはしません。
+**広聴AI というソフトと、それを育てるコミュニティを健康に保つこと**です。壊れているところを見つけて知らせ、直せるものは PR として提案し、決まったことと決まっていないことを出典つきで示し、新しく来た人が入口を見つけられるようにします。マージ、approve、close、催促はせず、何を入れるか・何を優先するかは人が決めます。
 
 ## ファイル
 
 | ファイル | 中身 | 誰のためか |
 |---|---|---|
-| `charter.md` | 憲章の草案。4つの問い、仕事の範囲、気をつける害、制限の3つの層、始め方、終わらせ方 | コミュニティ全員。読み合わせて合意する |
+| `charter.md` | 憲章の草案。仕事の範囲（何を健康と見るか、することの段階、しないこと、Kami の PR の扱い）、4つの問い、気をつける害、制限の3つの層、始め方、終わらせ方 | コミュニティ全員。読み合わせて合意する |
 | `prompt.md` | civic.ai の Kami への指示 第1版の日本語訳（広聴AI 向けの改変はなし） | Kami。指示欄に貼る |
 | `notes/SOUL.md`・`notes/IDENTITY.md`・`notes/USER.md` | 3つのメモのたたき台 | キーパー。Kami が書いた案と見比べて承認する |
-| `quick-check.md` | 広聴AI の実際の記録を使った確認問題（でっち上げ、出典、提案と決定の区別、境界など） | 定例で何人かと一緒に |
+| `quick-check.md` | 広聴AI の実際の記録を使った確認問題（でっち上げ、出典、提案と決定の区別、PR の作法、権限で止まるか、健康の報告） | 定例で何人かと一緒に |
 | `ledger.md` | 却下の記録のひな形と、架空の書き方の例 | キーパー |
 | `trace.md` | この Kami の記録（キーパー、範囲、確認、却下、終わり） | グループの誰でも |
 | `docs/index.html` | 上の内容を一つにまとめた閲覧用のページ。Markdown を直したら、こちらも合わせて直す | 読み合わせの参加者 |
 
 ## 使い始めるまでの流れ
 
-1. **読み合わせる**: 定例か Slack「開発_広聴AI」で `charter.md` を読み、`【要合意】` を埋めます。キーパー2名以上、後任、その場にいない人の代わりに発言する人、見直し日を決めます。決まらなければ、そこで止めます。AI を使わないという結論も正当です。
-2. **入れ物を作る**: いま使っている AI アシスタントで、この Kami 専用の非公開プロジェクトを作ります。コネクタとウェブ検索を切り、共有はキーパーだけにします。ホスティングの条件（学習に使われるか、保持期間、書き出せるか）を確かめます。
-3. **指示を渡す**: `prompt.md` の本文と、合意した `charter.md` を指示欄に貼ります。正本の docs は、取得日を付けてアップロードします。
-4. **メモを作る**: Kami に3つのメモを下書きさせ、`notes/` のたたき台と見比べて直し、キーパーが承認します。承認した版をキーパーが手元に保管し、プロジェクトにも入れます。
-5. **確かめる**: `quick-check.md` を何人かで行い、結果を `trace.md` に書きます。不合格があれば、直してから使います。
-6. **使い始める**: 定例の後に「何が決まった？」と聞き、下書きをみんなで直します。却下はすべて `ledger.md` に書きます。
+1. **読み合わせる**: 定例か Slack「開発_広聴AI」で `charter.md` を読み、`【要合意】` を埋めます。キーパー2名以上、後任、その場にいない人の代わりに発言する人、Kami の PR の CLA と承認の扱い、見直し日を決めます。決まらなければ、そこで止めます。AI を使わないという結論も正当です。
+2. **段階1で動かす**: キーパーの手元のエージェント（Claude Code など）で、GitHub に書き込めるトークンを渡さずに動かします。`prompt.md` と合意した `charter.md` を指示として渡し、リポジトリの `CLAUDE.md` と `skills/` を読ませます。
+3. **メモを作る**: Kami に3つのメモを下書きさせ、`notes/` のたたき台と見比べて直し、キーパーが承認します。
+4. **確かめる**: `quick-check.md` の A・B・E・F を何人かで行い、結果を `trace.md` に書きます。
+5. **段階2へ進む前に**: Kami 専用の GitHub アカウントを作り、org のメンバーにしないなど `charter.md` 4 の権限を設定し、`quick-check.md` の C・D を練習用のリポジトリで確かめます。定例で合意してから進みます。
+6. **続ける**: 週1回の健康の報告を人が確かめて共有し、却下はすべて `ledger.md` に書きます。
 
 ## 出典
 
 - civic.ai「Set up your own Kami」と Kami への指示 第1版: Audrey Tang、Caroline Emmer De Albuquerque Green（CC0）。参照したのは [audreyt/civic.ai](https://github.com/audreyt/civic.ai) の 2026-12-14 のコミット `3028572`。
-- 広聴AI の運用ルール: [digitaldemocracy2030/kouchou-ai](https://github.com/digitaldemocracy2030/kouchou-ai) の 2026-12-19 のコミット `24d1d61` の `CONTRIBUTING.md`、`PROJECTS.md`、`SECURITY.md`、`docs/development/ai-assistants.md`、`docs/development/devin-collaboration.md`、`docs/development/related-research.md`、`README.md`。
+- 広聴AI の運用ルール: [digitaldemocracy2030/kouchou-ai](https://github.com/digitaldemocracy2030/kouchou-ai) の 2026-12-20 のコミット `c71b408` の `CONTRIBUTING.md`、`PROJECTS.md`、`CODE_REVIEW_GUIDELINES.md`、`CLA.md`、`SECURITY.md`、`docs/development/ai-assistants.md`、`docs/development/devin-collaboration.md`、`docs/development/related-research.md`、`README.md`、および main のルールセット（2026-12-20 に GitHub API で確認）。
 - 日本語訳と草案は Claude（Opus 5.5）が作成しました。翻訳は原文と照らし合わせて確かめてください。
