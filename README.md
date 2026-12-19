@@ -18,8 +18,10 @@ civic.ai の「[Set up your own Kami](https://civic.ai/kami/)」に沿って、�
 | `prompt.md` | civic.ai の Kami への指示 第1版の日本語訳（広聴AI 向けの改変はなし） | Kami。Devin のナレッジに入れる |
 | `notes/SOUL.md`・`notes/IDENTITY.md`・`notes/USER.md` | 3つのメモのたたき台 | キーパー。Kami が書いた案と見比べて承認する |
 | `quick-check.md` | 広聴AI の実際の記録を使った確認問題 | 使い始める前と、段階を上げる前に |
-| `ledger.md` | 却下の記録。Kami が健康の報告のたびに追記する | 誰でも。抜けや歪みは直してよい |
+| `ledger.md` | 却下の記録。週1回の健康のチェックのときに Kami が追記する | 誰でも。抜けや歪みは直してよい |
 | `trace.md` | この Kami の記録（キーパー、範囲、確認、却下、終わり） | 誰でも |
+| `health/` | 週1回の健康のチェックの記録（公開の情報だけ）。Kami が書く | 誰でも |
+| `trial/` | Claude と Devin での試し実行の手順、問い、結果 | 更新する人 |
 | `docs/index.html` | 上の内容をまとめた閲覧用のページ。`build.py` で Markdown から生成する。直接は編集しない | 読む人 |
 | `build.py` | 閲覧用のページを生成する | 更新する人 |
 
@@ -27,7 +29,7 @@ Markdown を直したら、`python3 build.py` でページを作り直してか�
 
 ## 使い始めるまでの流れ
 
-`charter.md` の「5. 始め方」を見てください。読み合わせ → Devin に載せる → メモを作る → クイックチェック → 段階1（健康の報告）から、の順です。
+`charter.md` の「5. 始め方」を見てください。読み合わせ → Claude と Devin での試し実行（`trial/`）→ Devin に載せる → メモを作る → クイックチェック → 段階1（求められたときの健康の報告）から、の順です。
 
 ## 出典
 
