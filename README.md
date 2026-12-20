@@ -14,6 +14,7 @@ civic.ai の「[Set up your own Kami](https://civic.ai/kami/)」に沿って、�
 
 | ファイル | 中身 | 誰のためか |
 |---|---|---|
+| `AGENTS.md` | AI エージェント（Devin、Claude Code、Codex など）への入口。Kami として答えるときに読む順番と、読まないもの、いまの段階（試し実行で、書き込みはしない）。`CLAUDE.md` は `@AGENTS.md` の1行で、Claude Code はこれを経由して読む | Kami と、このリポジトリを直すエージェント |
 | `charter.md` | 憲章の草案。仕事の範囲（何を健康と見るか、段階、しないこと、Kami の PR の扱い）、4つの問い、気をつける害、読む資料と提案・決定の見分け方、制限の層、始め方、却下の記録、終わらせ方 | コミュニティ全員 |
 | `prompt.md` | civic.ai の Kami への指示 第1版の日本語訳（広聴AI 向けの改変はなし） | Kami。Devin のナレッジに入れる |
 | `notes/SOUL.md`・`notes/IDENTITY.md`・`notes/USER.md` | 3つのメモのたたき台 | キーパー。Kami が書いた案と見比べて承認する |
@@ -26,6 +27,12 @@ civic.ai の「[Set up your own Kami](https://civic.ai/kami/)」に沿って、�
 | `build.py` | 閲覧用のページを生成する | 更新する人 |
 
 Markdown を直したら、`python3 build.py` でページを作り直してからコミットしてください（Python の `markdown` パッケージが必要です）。
+
+## Kami に話しかける
+
+Devin なら、Slack で `@Devin kami-of-kouchou-ai で、Kami として答えて: （聞きたいこと）` のように頼みます。Devin はリポジトリの `AGENTS.md` を作業の前に読むので、読む順番や守ることを毎回書く必要はありません。Claude Code や Codex でも、このリポジトリで起動して「Kami として」と頼めば同じです。
+
+いまは試し実行の段階なので、Kami は答えるだけで、GitHub や Slack には書き込みません。
 
 ## 使い始めるまでの流れ
 

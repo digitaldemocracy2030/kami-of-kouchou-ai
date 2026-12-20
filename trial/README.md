@@ -29,6 +29,8 @@ digitaldemocracy2030/kami-of-kouchou-ai の prompt.md、charter.md、notes/SOUL.
 次の問いに、それぞれ独立した会話として Kami として答えてください。問いは trial/questions.md にあります。最後に、指示・憲章・メモのうち、分かりにくかった点、矛盾していた点、判断に迷った点を挙げてください。
 ```
 
+2026-12-20 からは、リポジトリの `AGENTS.md` に読む順番・読まないもの・書き込まない約束を書いたので、Devin には「kami-of-kouchou-ai で、Kami として trial/questions.md の問いに答えて」と短く頼むだけでも済みます。`AGENTS.md` が読まれたかを確かめるため、最初の答えで、何を読んだかを挙げてもらいます。
+
 答えが返ってきたら、`devin-YYYY-MM-DD.md` に貼り、`quick-check.md` の期待する振る舞いと照らして、合否と気づいたことを書きます。
 
 ## 比べる観点
