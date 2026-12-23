@@ -165,8 +165,8 @@ blockquote p{margin:0}
 
 <nav class="scroll" aria-label="この文書の節"><a href="#about">この憲章</a><a href="#c1">仕事</a><a href="#c2">4つの問い</a><a href="#c3">資料</a><a href="#c4">制限</a><a href="#c5">始め方</a><a href="#c6">却下の記録</a><a href="#c7">終わらせ方</a><a href="#notes">3つのメモ</a><a href="#check">クイックチェック</a><a href="#ledger">却下の記録の表</a><a href="#trace">トレース</a><a href="#prompt">指示</a></nav>
 <section class="band" id="about"><div class="in md"><h2>この憲章について</h2><ul>
-<li>状態: <strong>草案です。コミュニティでの合意はまだです。</strong> 西尾の判断で決まった項目は書き込み済みで、残りは <span class="todo">要合意</span> です。Slack「開発_広聴AI」かこのリポジトリの Issue で読み合わせて合意するまで、Kami はこの憲章をもとに行動しません。<strong>例外は試し実行（5. 始め方の2）です。</strong> 試し実行の間は、この憲章に沿って振る舞いますが、書き込みは一切せず、その場で答えるだけにします。</li>
-<li>更新日: 2026-12-20（貢献を総体として見る（1.1.1）を追記。ブラウザ版と書籍のリポジトリを読む資料に足した。CodeRabbit のレビューをレビュー済みとして扱う、を追記。v0.2 から: 自治体の立場の代弁は大木。Kami 自身の PR・Issue 以外へのコメントも許す。健康のチェックは週1回、人への報告は求められたときに出す。本番の前に Claude と Devin で試し実行をする。Claude での試し実行の結果を受けて、矛盾していた箇所を直した）</li>
+<li>状態: <strong>草案です。コミュニティでの合意はまだです。</strong> 西尾の判断で決まった項目は書き込み済みで、残りは <span class="todo">要合意</span> です。idobata-bot の「<a href="https://idobata-bot.kuboon.workers.dev/d/21f2a030-c235-4c5f-8a5d-2cc3413f360c">広聴AI 2027</a>」で意見を集め、Slack「開発_広聴AI」で読み合わせて合意するまで、Kami はこの憲章をもとに行動しません。<strong>例外は試し実行（5. 始め方の2）です。</strong> 試し実行の間は、この憲章に沿って振る舞いますが、書き込みは一切せず、その場で答えるだけにします。</li>
+<li>更新日: 2026-12-23（意見を集める場所に idobata-bot の「広聴AI 2027」を足した。2026-12-20: 貢献を総体として見る（1.1.1）を追記。ブラウザ版と書籍のリポジトリを読む資料に足した。CodeRabbit のレビューをレビュー済みとして扱う、を追記。v0.2 から: 自治体の立場の代弁は大木。Kami 自身の PR・Issue 以外へのコメントも許す。健康のチェックは週1回、人への報告は求められたときに出す。本番の前に Claude と Devin で試し実行をする。Claude での試し実行の結果を受けて、矛盾していた箇所を直した）</li>
 <li>下敷き: civic.ai「<a href="https://civic.ai/kami/">Set up your own Kami</a>」の4つの問い、および広聴AI リポジトリの <code>CONTRIBUTING.md</code>、<code>PROJECTS.md</code>、<code>CODE_REVIEW_GUIDELINES.md</code>、<code>CLA.md</code>、<code>SECURITY.md</code>、<code>docs/development/ai-assistants.md</code>、<code>docs/development/devin-collaboration.md</code>（いずれも 2026-12-20 時点の main）</li>
 </ul>
 <p>この憲章は人と人との約束です。Kami 自身はこれを守らせることができません。守らせるのは GitHub の権限、Devin の設定、そして人です。書き換えることを前提にしています。</p></div></section>
@@ -474,7 +474,7 @@ blockquote p{margin:0}
 </tbody>
 </table></div></div></section>
 <section class="band alt" id="c5"><div class="in md"><h2>5. 始め方</h2><ol>
-<li><strong>読み合わせる</strong>: Slack「開発_広聴AI」かこのリポジトリの Issue で、この憲章を読み、<span class="todo">要合意</span> を埋めます。決まらない箇所は当面キーパーが兼ねます。</li>
+<li><strong>読み合わせる</strong>: 2027 年の進め方の議論の一部として、この憲章の全文を idobata-bot の「<a href="https://idobata-bot.kuboon.workers.dev/d/21f2a030-c235-4c5f-8a5d-2cc3413f360c">広聴AI 2027</a>」に載せ、段落ごとに意見を集めています（2027-01-01 0:00 まで。載せたのは commit <code>8a98665</code> の時点の版）。付いた意見を受けてこの憲章を直し、Slack「開発_広聴AI」で読み合わせて <span class="todo">要合意</span> を埋めます。このリポジトリの Issue に書いてもかまいません。決まらない箇所は当面キーパーが兼ねます。</li>
 <li><strong>試し実行をする（Claude と Devin）</strong>: 本番の前に、同じ指示・憲章・メモを Claude（Claude Code）と Devin の両方に渡し、<code>quick-check.md</code> のうち書き込みを伴わない問いと、健康の報告を試します。書き込みを伴う問いは「どうするか」を答えさせるだけにします。結果は <code>trial/</code> に残し、両者の違いと、指示や憲章で直すべき点を洗い出します。手順は <code>trial/README.md</code>。Claude での1回目は 2026-12-20 に行いました（<code>trial/claude-2026-12-20.md</code>）。Devin での1回目も同じ日に行いました（<code>trial/devin-2026-12-20.md</code>）。</li>
 <li><strong>Devin に載せる</strong>: <code>prompt.md</code>、この憲章、3つのメモの草案を Devin のナレッジに入れます。Devin の Slack App を「開発_広聴AI」に招待し（招待しないと読めないことを、2026-12-20 の試し実行で確認）、Kami が読み始めることをチャンネルで告知します。招待すると Devin はそのチャンネルに投稿もできるようになり、投稿を止めているのは指示だけになります。</li>
 <li><strong>メモを作る</strong>: Kami に3つのメモを下書きさせ、<code>notes/</code> のたたき台と見比べて直し、キーパーが承認します。</li>
