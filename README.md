@@ -25,6 +25,8 @@ civic.ai の「[Set up your own Kami](https://civic.ai/kami/)」に沿って、�
 | `trial/` | Claude と Devin での試し実行の手順、問い、結果 | 更新する人 |
 | `docs/index.html` | 上の内容をまとめた閲覧用のページ。`build.py` で Markdown から生成する。直接は編集しない | 読む人 |
 | `build.py` | 閲覧用のページを生成する | 更新する人 |
+| `surplus.md` | 余ったトークンを使うよう頼まれたときの、Kami の手順。Claude Code では `.claude/skills/spend-surplus/` からも呼べる | Kami と、頼む人 |
+| `tools/status.sh` | 広聴AI の PR・Issue・CI の状況を一覧にする（読むだけ。`gh` が必要） | Kami |
 
 Markdown を直したら、`python3 build.py` でページを作り直してからコミットしてください（Python の `markdown` パッケージが必要です）。
 
