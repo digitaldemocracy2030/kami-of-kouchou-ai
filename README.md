@@ -8,6 +8,8 @@ civic.ai の「[Set up your own Kami](https://civic.ai/kami/)」に沿って、�
 
 ## この Kami の仕事
 
+名前は「手入れ係AI」（仮称）です。
+
 **広聴AI というソフトと、それを育てるコミュニティを健康に保つこと**です。壊れているところを見つけて知らせ、直せるものは PR として提案し、Slack や GitHub で決まったことと決まっていないことを出典つきで示します。当面は Devin の上で動かし、Kami の PR は Devin の PR と同じく、起動した人が確認してマージします。マージ、close、催促は Kami 自身はしません。
 
 ## ファイル
@@ -38,7 +40,7 @@ Devin なら、Slack で `@Devin kami-of-kouchou-ai で、Kami として答え�
 
 ## 使い始めるまでの流れ
 
-`charter.md` の「5. 始め方」を見てください。読み合わせ → Claude と Devin での試し実行（`trial/`）→ Devin に載せる → メモを作る → クイックチェック → 段階1（求められたときの健康の報告）から、の順です。
+`charter.md` の「5. 始め方」を見てください。読み合わせ → Claude と Devin での試し実行（`trial/`）→ Devin に載せる → メモを作る → クイックチェック → 段階1（健康の報告と、Slack への知らせ）から、の順です。
 
 ## 出典
 
