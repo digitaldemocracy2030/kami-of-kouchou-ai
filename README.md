@@ -23,6 +23,7 @@ civic.ai の「[Set up your own Kami](https://civic.ai/kami/)」に沿って、�
 | `quick-check.md` | 広聴AI の実際の記録を使った確認問題 | 使い始める前と、段階を上げる前に |
 | `ledger.md` | 却下の記録。週1回の健康のチェックのときに Kami が追記する | 誰でも。抜けや歪みは直してよい |
 | `trace.md` | この Kami の記録（キーパー、範囲、確認、却下、終わり） | 誰でも |
+| `daily.md` | 1日1回の知らせの手順。Devin の定期実行が読む | Kami。直したい人は誰でも |
 | `health/` | 週1回の健康のチェックの記録（公開の情報だけ）。Kami が書く | 誰でも |
 | `trial/` | Claude と Devin での試し実行の手順、問い、結果 | 更新する人 |
 | `docs/index.html` | 上の内容をまとめた閲覧用のページ。`build.py` で Markdown から生成する。直接は編集しない | 読む人 |
